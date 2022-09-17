@@ -7,10 +7,10 @@ Precargar partidos a apostar (creando el bootstrap/seeder o bien vía API si con
 
 ### Backend
 Las clases principales del modelo son:
-Competition
-Match
-Team
-Pronostic
+* Competition
+* Match
+* Team
+* Pronostic
 
 Las mismas se usan para almacenar la información recuperada con la API y mostrar algunas de sus características. Las competiciones contienen un emblema y un nombre, además de una lista con la totalidad de los partidos que se disputan en la misma. Un partido contiene un id y la información de los equipos involucrados, tanto local como visitante. Un equipo contiene una identificación, su escudo y su nombre. Un pronóstico contiene un id de partido y el resultado que ingresó el usuario para ese partido.
 
