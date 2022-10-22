@@ -15,3 +15,6 @@
 ## Visualizar torneo
 * El usuario podrá visualizar los torneos en los que se encuentra participando. Si es el creador del torneo, podrá invitar a otros usuarios a participar del mismo.
 * Los usuarios participantes podrán visualizar al resto de sus competidores junto con sus respectivos puntajes.
+
+# Diagrama de arquitectura:
+![image](https://user-images.githubusercontent.com/42482452/197341229-cf17c9d9-6414-40d6-b0ef-4e673c9c6cf7.png)
